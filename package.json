@@ -1,0 +1,38 @@
+{
+  "name": "premium-scroll-animation",
+  "version": "1.0.0",
+  "description": "Premium scroll-driven website inspired by BoilerLab, Apple, Stripe, and Linear",
+  "scripts": {
+    "dev": "HOST=0.0.0.0 PORT=3080 TZ=Etc/UTC next dev",
+    "build": "TZ=Etc/UTC next build",
+    "start": "HOST=${HOST:-0.0.0.0} PORT=${PORT:-3080} TZ=Etc/UTC next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.80.0",
+    "@react-three/fiber": "^8.13.0",
+    "@studio-freight/lenis": "^1.0.0",
+    "bcryptjs": "^2.4.3",
+    "framer-motion": "^10.16.0",
+    "gsap": "^3.12.2",
+    "lottie-react": "^2.4.0",
+    "mysql2": "^3.6.0",
+    "next": "15.5.20",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "split-type": "^0.3.2",
+    "three": "^0.160.0",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "15.5.20",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.3.0"
+  }
+}

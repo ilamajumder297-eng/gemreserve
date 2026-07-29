@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  TZ = "Etc/UTC"
+
+[context.production.environment]
+  TZ = "Etc/UTC"
+
+[context.deploy-preview.environment]
+  TZ = "Etc/UTC"
+
+[context.branch-deploy.environment]
+  TZ = "Etc/UTC"

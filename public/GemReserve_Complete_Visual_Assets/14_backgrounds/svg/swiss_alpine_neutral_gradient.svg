@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160" fill="none" role="img" aria-label="Swiss neutral alpine gradient background">
+  <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#14212A"/><stop offset=".55" stop-color="#263A44"/><stop offset="1" stop-color="#0B1115"/></linearGradient>
+      <linearGradient id="snow"><stop stop-color="#DDE7E6" stop-opacity=".72"/><stop offset="1" stop-color="#60747B" stop-opacity=".22"/></linearGradient>
+      <radialGradient id="sun"><stop stop-color="#F3C766" stop-opacity=".25"/><stop offset="1" stop-color="#F3C766" stop-opacity="0"/></radialGradient></defs>
+  <rect width="3840" height="2160" fill="url(#sky)"/><circle cx="2940" cy="430" r="620" fill="url(#sun)"/>
+      <path d="M0 1640 520 1150 890 1450 1510 460 2230 1510 2760 990 3390 1570 3840 1270V2160H0Z" fill="#10191E"/>
+      <path d="M780 1450 1510 460 1885 970 1700 860 1515 1120 1385 880 1160 1230Z" fill="url(#snow)"/>
+      <path d="M0 1810C760 1630 1370 1710 1950 1800S3070 1950 3840 1690V2160H0Z" fill="#071013" opacity=".9"/>
+      <path d="M0 1940C820 1770 1510 1880 2090 1960S3220 2050 3840 1870" stroke="#D99A22" stroke-width="5" opacity=".16"/>
+</svg>

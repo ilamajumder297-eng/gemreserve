@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 320 320" role="img" aria-label="GemReserve GR monogram">
+  
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F6D77B"/><stop offset=".32" stop-color="#D99A22"/><stop offset=".7" stop-color="#A76412"/><stop offset="1" stop-color="#F6D77B"/></linearGradient>
+    <linearGradient id="enamel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17212A"/><stop offset=".45" stop-color="#060B0F"/><stop offset="1" stop-color="#101820"/></linearGradient>
+    
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF6B5D"/><stop offset=".45" stop-color="#A9071B"/><stop offset="1" stop-color="#39000A"/></linearGradient>
+    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#69F0B3"/><stop offset=".42" stop-color="#087846"/><stop offset="1" stop-color="#002B20"/></linearGradient>
+    <linearGradient id="amethyst" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4A6FF"/><stop offset=".46" stop-color="#7020A0"/><stop offset="1" stop-color="#25083A"/></linearGradient>
+    <linearGradient id="sapphire" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6CB8FF"/><stop offset=".45" stop-color="#1454C9"/><stop offset="1" stop-color="#071B60"/></linearGradient>
+    <radialGradient id="citrine"><stop stop-color="#FFF0A1"/><stop offset=".55" stop-color="#E59A13"/><stop offset="1" stop-color="#6E3600"/></radialGradient>
+    
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/><feOffset dy="7" result="o"/><feColorMatrix in="o" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .45 0"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="gemGlow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="2.5" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <circle cx="160" cy="160" r="136" fill="#060B0F" stroke="url(#gold)" stroke-width="12"/>
+  <path d="M160 45L259 102V218L160 275 61 218V102Z" fill="none" stroke="#D99A22" stroke-width="4" opacity=".8"/>
+  <g fill="none" stroke="#F6D77B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M151 94a68 68 0 1 0 4 104h-47v-25h72"/>
+    <path d="M184 101v119m0-111h36c48 0 48 62 0 62h-36m39 0 46 49"/>
+  </g>
+  <circle cx="160" cy="160" r="146" fill="none" stroke="#F6D77B" stroke-width="2" opacity=".65"/>
+</svg>

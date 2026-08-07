@@ -9,7 +9,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "#0f0f0f",
+        background: "#010102",
         foreground: "#ffffff",
         muted: "#666666",
       },

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2200" viewBox="0 0 360 440" role="img" aria-label="GemReserve multigem gold shield">
+
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F6D77B"/><stop offset=".32" stop-color="#D99A22"/><stop offset=".7" stop-color="#A76412"/><stop offset="1" stop-color="#F6D77B"/></linearGradient>
+    <linearGradient id="enamel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17212A"/><stop offset=".45" stop-color="#060B0F"/><stop offset="1" stop-color="#101820"/></linearGradient>
+    
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF6B5D"/><stop offset=".45" stop-color="#A9071B"/><stop offset="1" stop-color="#39000A"/></linearGradient>
+    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#69F0B3"/><stop offset=".42" stop-color="#087846"/><stop offset="1" stop-color="#002B20"/></linearGradient>
+    <linearGradient id="amethyst" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4A6FF"/><stop offset=".46" stop-color="#7020A0"/><stop offset="1" stop-color="#25083A"/></linearGradient>
+    <linearGradient id="sapphire" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6CB8FF"/><stop offset=".45" stop-color="#1454C9"/><stop offset="1" stop-color="#071B60"/></linearGradient>
+    <radialGradient id="citrine"><stop stop-color="#FFF0A1"/><stop offset=".55" stop-color="#E59A13"/><stop offset="1" stop-color="#6E3600"/></radialGradient>
+    
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/><feOffset dy="7" result="o"/><feColorMatrix in="o" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .45 0"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="gemGlow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="2.5" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path d="M180 18C143 42 95 54 38 45L50 201C59 302 105 369 180 420C255 369 301 302 310 201L322 45C265 54 217 42 180 18Z" fill="url(#enamel)" stroke="url(#gold)" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M180 39C143 59 105 67 59 62L69 199C76 282 113 340 180 389C247 340 284 282 291 199L301 62C255 67 217 59 180 39Z" fill="none" stroke="#F6D77B" stroke-width="3.5" opacity=".9"/>
+    <path d="M180 45V364M80 113L278 284M280 111L83 286M66 238H293M117 72L258 337M245 70L109 338" fill="none" stroke="#D99A22" stroke-width="2" opacity=".55"/>
+    <g fill="#F6D77B" opacity=".9">
+      <circle cx="80" cy="113" r="4"/><circle cx="280" cy="111" r="4"/><circle cx="66" cy="238" r="4"/><circle cx="293" cy="238" r="4"/><circle cx="117" cy="72" r="4"/><circle cx="245" cy="70" r="4"/><circle cx="109" cy="338" r="4"/><circle cx="258" cy="337" r="4"/>
+    </g>
+    <g filter="url(#gemGlow)"><polygon points="180,58 220,98 180,143 140,98" fill="url(#ruby)" stroke="#D99A22" stroke-width="4"/><path d="M180 58V143 M140 98H220 M180 58L160 98 180 143 200 98Z" fill="none" stroke="#FFD3C9" stroke-width="2" opacity=".75"/></g><g filter="url(#gemGlow)"><polygon points="72,153 121,135 153,170 128,229 78,217 58,181" fill="url(#emerald)" stroke="#D99A22" stroke-width="4"/><path d="M72 153L108 181 121 135M108 181L128 229M58 181H108L153 170" fill="none" stroke="#B3FFE0" stroke-width="2" opacity=".75"/></g><g filter="url(#gemGlow)"><polygon points="239,137 295,158 302,204 265,232 218,213 211,168" fill="url(#amethyst)" stroke="#D99A22" stroke-width="4"/><path d="M239 137L255 182 295 158M255 182L265 232M211 168L255 182 302 204" fill="none" stroke="#F2D0FF" stroke-width="2" opacity=".75"/></g><g filter="url(#gemGlow)"><polygon points="139,268 181,244 224,269 218,326 180,351 141,326" fill="url(#sapphire)" stroke="#D99A22" stroke-width="4"/><path d="M181 244L180 301 139 268M180 301L224 269M141 326L180 301 218 326" fill="none" stroke="#B7D9FF" stroke-width="2" opacity=".75"/></g><g filter="url(#gemGlow)"><circle cx="181" cy="204" r="29" fill="url(#citrine)" stroke="#D99A22" stroke-width="4"/><path d="M181 175L196 190 210 204 196 218 181 233 166 218 152 204 166 190Z M152 204H210 M181 175V233" fill="none" stroke="#FFF0B0" stroke-width="2" opacity=".75"/></g>
+    <path d="M181 160L214 181 202 223 181 243 159 223 148 181Z" fill="#060B0F" stroke="url(#gold)" stroke-width="4"/>
+    <g fill="none" stroke="#F6D77B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M177 181a18 18 0 1 0 1 26h-12v-8h20"/>
+      <path d="M190 183v37m0-35h12c15 0 15 20 0 20h-12m13 0 13 15"/>
+    </g>
+    <path d="M180 18L193 44 180 52 167 44Z" fill="url(#gold)"/>
+  </g>
+</svg>
